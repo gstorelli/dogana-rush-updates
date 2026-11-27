@@ -1,0 +1,6 @@
+Musiche di DOGANA RUSH (v3)
+
+Brani strumentali originali generati con Google Lyria 3 Pro via OpenRouter
+(tools/music-gen/lyria.mjs, prompt nel file). 150 s al massimo, MP3 112 kbps,
+-16 LUFS. Pescara, Pescara by Night e SOGEI restano procedurali (js/audio.js).
+Nessuna chiave API nel progetto.

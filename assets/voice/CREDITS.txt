@@ -1,0 +1,9 @@
+Voci di DOGANA RUSH generate con Cartesia Sonic.
+Voci italiane: Franco (annunciatore, nemici, colleghi), Elena (Adele), Fabio (Rocco), Alessio (Mega Direttore).
+Modello: sonic-3.6
+91 clip MP3: annunciatore, personaggi giocabili, boss, nemici, colleghi e battute contestuali.
+Nessuna chiave API o credenziale è inclusa nel progetto.
+
+v3 (2026-11): annunciatore e nemici maschili v2 rifatti con Cartesia Franco (sonic-3.6),
+più annunci nuovi e grida delle super (Franco, Elena, Fabio): tools/voice-gen/cartesia-voice.mjs.
+Chiara e Marcello: Fish Audio s2.1-pro (tools/voice-gen/fish-voice.mjs), voci usate con consenso.
