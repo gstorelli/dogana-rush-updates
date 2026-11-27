@@ -4,7 +4,7 @@
   "released": "2026-11-27",
   "publishedAt": "2026-11-27T12:17:23.899Z",
   "releaseUrl": "https://github.com/gstorelli/dogana-rush-updates/releases/tag/v3.0.0",
-  "notes": "v3.0.0: Chiara, Marcello, minigiochi 3D, dialoghi doppiati e musica registrata\nVersione 3.0.0 (app, web e Android), cache del service worker v19,\nchangelog della release.\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "notes": "- Nuovi funzionari: Chiara (Splendida P.O.) e Marcello, con voci dedicate.\n- Dialoghi doppiati con ritratti per tutti i livelli e i boss; Giulio Cesare e la Presidente rifatti.\n- Minigiochi 3D: BOOMEROCRAZIA (corsa in terza persona contro i colleghi anziani) e TIMBRO PERFETTO (timbro a due e a tre).\n- Cinematiche 3D, stile \"Pratica esemplare\", schivata e super a tutto schermo.\n- Musica registrata per menu, livelli e boss; nuova sigla di caricamento.\n- Comandi touch risistemati, voci più affidabili su Android, archivio livelli con scelta del personaggio.\n- Cache SW v19.",
   "web": {
     "url": "https://github.com/gstorelli/dogana-rush-updates/releases/latest/download/DOGANA_RUSH_WEB_3.0.0.zip",
     "size": 67689144,
